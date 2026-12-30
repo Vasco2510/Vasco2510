@@ -4,7 +4,7 @@ Estudiante de Ciencia de la Computación en UTEC (décimo superior, beca por mé
 
 ## Proyectos destacados
 
-| Proyecto | Qué es | Tecnologías |
+| Proyecto | Cómo lo describo yo | Tecnologías |
 |---|---|---|
 | [Global News Intelligence](https://github.com/Vasco2510/global-news-etl) | Pipeline ETL diario sobre noticias globales, con 403 941 registros en tres bases de datos. Proyecto en equipo; me encargué de la orquestación. | Python, Airflow, MongoDB, Cassandra, Neo4j |
 | [Facturo](https://github.com/Vasco2510/Facturo) | App web de caja para tiendas: escaneo de códigos de barras, stock y funcionamiento sin internet. | TypeScript, PWA, IndexedDB |
